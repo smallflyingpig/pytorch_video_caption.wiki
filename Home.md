@@ -1,3 +1,3 @@
 Welcome to the pytorch_video_caption wiki!  
 
-![S2VT](./picture/s2vt.png)
+![S2VT](https://github.com/smallflyingpig/pytorch_video_caption/blob/master/picture/s2vt.png)
